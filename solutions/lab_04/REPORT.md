@@ -38,4 +38,70 @@
 <img width="568" height="248" alt="image" src="https://github.com/user-attachments/assets/aa1ce6e1-cdb7-4674-95cf-c13db2757b0c" />
 
 # Часть 3
+### Задание 1
+<img width="1021" height="839" alt="image" src="https://github.com/user-attachments/assets/fe0e675f-ed9a-44f3-929d-f26b9e7bdb0a" />
 
+### Задание 2
+<img width="834" height="849" alt="image" src="https://github.com/user-attachments/assets/d39b6259-97d4-469f-843e-7d23639214ba" />
+<img width="530" height="338" alt="image" src="https://github.com/user-attachments/assets/f5a7386f-ffd1-474a-b077-1bbe4e7369ee" />
+
+### Задание 3
+<img width="634" height="177" alt="image" src="https://github.com/user-attachments/assets/60b67274-d569-4824-b36d-e14900fef836" />
+
+### Задание 4
+<img width="572" height="105" alt="image" src="https://github.com/user-attachments/assets/9abcd1b1-e974-4364-9a57-05969305aeff" />
+
+### Задание 5
+<img width="668" height="114" alt="image" src="https://github.com/user-attachments/assets/85136634-4588-46a3-9773-f4ad4b8c79e0" />
+
+# Часть 4
+### Задание 1
+<img width="879" height="440" alt="image" src="https://github.com/user-attachments/assets/c0e4b016-cb84-477a-843e-829a68c40748" />
+<img width="359" height="300" alt="image" src="https://github.com/user-attachments/assets/4b6f9c04-15c6-4626-9ab9-c2181fcde082" />
+
+### Задание 2
+<img width="368" height="466" alt="image" src="https://github.com/user-attachments/assets/d42f9c3a-387d-42b9-bd76-bada153b656c" />
+
+### Задание 3
+<img width="1292" height="422" alt="image" src="https://github.com/user-attachments/assets/ce15f02a-3116-424a-a660-a5beaf1cb161" />
+
+### Задание 4
+<img width="1325" height="691" alt="image" src="https://github.com/user-attachments/assets/8ef49c65-09f5-4650-9afe-1e3aabc0f132" />
+<img width="615" height="316" alt="image" src="https://github.com/user-attachments/assets/52a76789-d342-4766-aaa2-58618c3607c4" />
+
+### Задание 5
+<img width="1327" height="177" alt="image" src="https://github.com/user-attachments/assets/708f4939-3cb0-4bcf-871d-62854c034425" />
+<img width="617" height="317" alt="image" src="https://github.com/user-attachments/assets/b4393642-33a3-4900-b229-85d095c74855" />
+
+### Задание 6
+<img width="1325" height="352" alt="image" src="https://github.com/user-attachments/assets/a6d00d7c-aeb7-4a09-b51b-0ff58b31e485" />
+<img width="605" height="319" alt="image" src="https://github.com/user-attachments/assets/8aa494db-343d-4996-9fab-a1a19534c3de" />
+
+### Задание 7
+<img width="599" height="770" alt="image" src="https://github.com/user-attachments/assets/9edb1ca7-64d4-4252-aacf-12c2f5aef6eb" />
+<img width="1324" height="665" alt="image" src="https://github.com/user-attachments/assets/35d963ec-52c1-4ca2-b4dd-01009b7a4414" />
+<img width="583" height="468" alt="image" src="https://github.com/user-attachments/assets/71001dee-1ab5-4afe-aa76-477eea298165" />
+<img width="1310" height="629" alt="image" src="https://github.com/user-attachments/assets/48b83a99-b132-4735-81e6-84cd5aca8f3a" />
+<img width="1349" height="805" alt="image" src="https://github.com/user-attachments/assets/79e5c112-18f2-4ecc-9888-5d8850de96ee" />
+<img width="1091" height="734" alt="image" src="https://github.com/user-attachments/assets/c7756ece-5dde-4f6d-9c48-300838680dd6" />
+
+### Задание 8
+<img width="1328" height="509" alt="image" src="https://github.com/user-attachments/assets/93f58574-fa48-4cf0-bb69-bef3cbfd89d0" />
+<img width="734" height="801" alt="image" src="https://github.com/user-attachments/assets/25940bd4-86be-4a83-9ed3-a7f7e78c1291" />
+<img width="1280" height="491" alt="image" src="https://github.com/user-attachments/assets/af1aa6b8-b56f-4a3d-b459-bd502fdbdf45" />
+
+### Задание 9
+<img width="540" height="197" alt="image" src="https://github.com/user-attachments/assets/788fac45-9102-4e3b-8bc8-66005c2779b5" />
+
+# Часть 5
+### Задание 1
+<img width="932" height="546" alt="image" src="https://github.com/user-attachments/assets/e269e511-774c-467e-97e0-7d28624e571f" />
+
+### Задание 2
+<img width="623" height="141" alt="image" src="https://github.com/user-attachments/assets/34dd40ff-3184-4798-a06e-4501701a96eb" />
+
+### Задание 3
+<img width="1402" height="842" alt="image" src="https://github.com/user-attachments/assets/e3458814-d5b8-4206-aaf6-ae0c9e3dbc9c" />
+<img width="913" height="445" alt="image" src="https://github.com/user-attachments/assets/ddbe397d-8cef-4a54-ae7e-2b19744c0fb9" />
+
+# Часть 6
