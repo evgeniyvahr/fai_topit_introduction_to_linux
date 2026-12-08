@@ -150,3 +150,26 @@
 ### Задание 5
 <img width="1333" height="133" alt="image" src="https://github.com/user-attachments/assets/cd28ee3b-693d-459b-a933-834352009cf7" />
 
+# Часть 7
+### С LVM
+<img width="872" height="822" alt="image" src="https://github.com/user-attachments/assets/2e904d4e-3320-4c75-884c-bfba347ba15b" />
+<img width="667" height="725" alt="image" src="https://github.com/user-attachments/assets/8c730daf-39f4-45d0-849b-98e141994176" />
+<img width="475" height="452" alt="image" src="https://github.com/user-attachments/assets/d2db36ca-43fa-4e9b-8b96-5b747305145a" />
+<img width="1077" height="802" alt="image" src="https://github.com/user-attachments/assets/b3cfdf6f-f103-4276-959c-388fd25ce8cc" />
+<img width="1334" height="506" alt="image" src="https://github.com/user-attachments/assets/967f0b51-0d3e-46fb-92ab-5d29c42ab6ed" />
+<img width="1334" height="766" alt="image" src="https://github.com/user-attachments/assets/f74f00b8-01b1-46d1-9a78-b206f576a607" />
+<img width="695" height="617" alt="image" src="https://github.com/user-attachments/assets/a669b7b1-b3e9-4a1c-bd5f-cb99f27c7042" />
+<img width="833" height="765" alt="image" src="https://github.com/user-attachments/assets/0d8276d0-3a49-4a8a-ad71-44b78fd3707e" />
+<img width="754" height="292" alt="image" src="https://github.com/user-attachments/assets/3f09c73a-2a7e-4ef5-b349-bc4f7f15bb3e" />
+
+### Без LVM
+<img width="851" height="430" alt="image" src="https://github.com/user-attachments/assets/12c76345-59b6-408a-9abc-6990aa03b023" />
+<img width="269" height="60" alt="image" src="https://github.com/user-attachments/assets/3c6cc809-e1be-4575-ba85-ef81899e3c04" />
+
+### Без прав
+<img width="809" height="511" alt="image" src="https://github.com/user-attachments/assets/bd67ff4a-70f7-4595-91d0-87c881c7fae9" />
+
+### Логи
+<img width="509" height="139" alt="image" src="https://github.com/user-attachments/assets/cad8ab47-b00d-48ff-957d-e994e87db60f" />
+
+# Вопросы и задания
