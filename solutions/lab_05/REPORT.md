@@ -1,4 +1,4 @@
-<img width="1891" height="922" alt="image" src="https://github.com/user-attachments/assets/055ff069-f2f0-4737-b4f8-6bab19ed9fdb" /><img width="1891" height="922" alt="image" src="https://github.com/user-attachments/assets/1bb95334-d0e9-4daa-a496-75355a38d856" /># Часть 1
+# Часть 1
 ### Задание 1
 <img width="940" height="412" alt="image" src="https://github.com/user-attachments/assets/19489493-aa80-4788-89fd-7d4d872648d5" />
 
